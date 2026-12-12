@@ -1,7 +1,7 @@
 {
   "name": "world-religion-projections",
-  "title": "World Religion Projections",
-  "description": "This dataset contains the estimated religious composition of 198 countries and territories for 2010 to 2050.",
+  "title": "World religions projected to 2050",
+  "description": "By 2050 there will be nearly as many Muslims as Christians, about 2.8 billion against 2.9 billion, as the number of Muslims grows by 70% from 2010 and Christians by a third. These are Pew Research Center projections of the religious make-up of 198 countries and territories, every ten years from 2010 to 2050.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -272,21 +272,148 @@
   ],
   "views": [
     {
-      "name": "comparision-of-major-3-religions",
-      "title": "comparision of major 3 religions over the years",
+      "name": "muslims-catch-up",
+      "title": "By 2050 there will be nearly as many Muslims as Christians",
       "resources": [
         "world-major-3-religions"
       ],
+      "specType": "vega-lite",
       "spec": {
-        "type": "line",
-        "group": "Year",
-        "series": [
-          "Christians",
-          "Muslims",
-          "Hindus"
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "fold": [
+              "Christians",
+              "Muslims",
+              "Hindus"
+            ],
+            "as": [
+              "religion",
+              "people"
+            ]
+          },
+          {
+            "calculate": "datum.people / 1e9",
+            "as": "billions"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line"
+            },
+            "encoding": {
+              "x": {
+                "field": "Year",
+                "type": "quantitative",
+                "axis": {
+                  "title": null,
+                  "format": "d",
+                  "values": [
+                    2010,
+                    2020,
+                    2030,
+                    2040,
+                    2050
+                  ]
+                }
+              },
+              "y": {
+                "field": "billions",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    3.2
+                  ]
+                },
+                "axis": {
+                  "title": "People (billions)"
+                }
+              },
+              "color": {
+                "field": "religion",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Muslims",
+                    "Christians",
+                    "Hindus"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d",
+                    "#c4c8ce"
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "religion",
+                  "type": "nominal",
+                  "title": "Religion"
+                },
+                {
+                  "field": "Year",
+                  "type": "quantitative",
+                  "format": "d"
+                },
+                {
+                  "field": "billions",
+                  "type": "quantitative",
+                  "format": ".2f",
+                  "title": "People (billions)"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.Year == 2050"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontSize": 11
+            },
+            "encoding": {
+              "x": {
+                "field": "Year",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "billions",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "religion"
+              },
+              "color": {
+                "field": "religion",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "Muslims",
+                    "Christians",
+                    "Hindus"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d",
+                    "#8b929d"
+                  ]
+                }
+              }
+            }
+          }
         ]
-      },
-      "specType": "simple"
+      }
     }
   ]
 }
