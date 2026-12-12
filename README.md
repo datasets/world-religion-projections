@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/world-religion-projections"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Pew projects that by 2050 there will be nearly as many Muslims as Christians, about 2.8 billion against 2.9 billion, as the number of Muslims grows by 70% from 2010 and Christians by a third. The data gives Pew Research Center projections of the religious make-up of 198 countries and territories, every ten years from 2010 to 2050.
+Pew projects that by 2050 there will be nearly as many Muslims as Christians, about 2.8 billion against 2.9 billion, as the number of Muslims grows by 70% from 2010 and Christians by a third. The data gives Pew Research Center projections of the religious make-up of every country and territory, every ten years from 2010 to 2050.
 
 ## Data
 The data is sourced from [Pew Research Center](https://www.pewresearch.org/religion/2015/04/02/religious-projections-2010-2050/).
