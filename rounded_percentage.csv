@@ -1,11 +1,11 @@
 Year,Region,Country,Buddhists,Christians,Folk Religions,Hindus,Jews,Muslims,Other Religions,Unaffiliated
-2010, World, All Countries,7.1,31.4,5.9,15.0,1.0,23.2,1.0,16.4
-2010,North America, All Countries,1.1,77.4,1.0,1.0,1.8,1.0,1.0,17.1
-2010,Latin America-Caribbean, All Countries,1.0,90.0,1.7,1.0,1.0,1.0,1.0,7.7
-2010,Europe, All Countries,1.0,74.5,1.0,1.0,1.0,5.9,1.0,18.8
-2010,Middle East-North Africa, All Countries,1.0,3.7,1.0,1.0,1.6,93.0,1.0,1.0
-2010,Sub-Saharan Africa, All Countries,1.0,62.9,3.3,1.0,1.0,30.2,1.0,3.2
-2010,Asia-Pacific, All Countries,11.9,7.1,9.0,25.3,1.0,24.3,1.3,21.2
+2010,World,All Countries,7.1,31.4,5.9,15.0,1.0,23.2,1.0,16.4
+2010,North America,All Countries,1.1,77.4,1.0,1.0,1.8,1.0,1.0,17.1
+2010,Latin America-Caribbean,All Countries,1.0,90.0,1.7,1.0,1.0,1.0,1.0,7.7
+2010,Europe,All Countries,1.0,74.5,1.0,1.0,1.0,5.9,1.0,18.8
+2010,Middle East-North Africa,All Countries,1.0,3.7,1.0,1.0,1.6,93.0,1.0,1.0
+2010,Sub-Saharan Africa,All Countries,1.0,62.9,3.3,1.0,1.0,30.2,1.0,3.2
+2010,Asia-Pacific,All Countries,11.9,7.1,9.0,25.3,1.0,24.3,1.3,21.2
 2010,Asia-Pacific,Afghanistan,1.0,1.0,1.0,1.0,1.0,99.0,1.0,1.0
 2010,Europe,Albania,1.0,18.0,1.0,1.0,1.0,80.3,1.0,1.4
 2010,Middle East-North Africa,Algeria,1.0,1.0,1.0,1.0,1.0,97.9,1.0,1.8
@@ -240,13 +240,13 @@ Year,Region,Country,Buddhists,Christians,Folk Religions,Hindus,Jews,Muslims,Othe
 2010,Latin America-Caribbean,Curacao,1.0,93.9,1.2,1.0,1.0,1.0,1.0,3.3
 2010,Latin America-Caribbean,Sint Maarten,1.0,93.9,1.2,1.0,1.0,1.0,1.0,3.3
 2010,Latin America-Caribbean,Caribbean Netherlands,1.0,93.9,1.2,1.0,1.0,1.0,1.0,3.3
-2020, World, All Countries,6.6,31.1,5.6,15.2,1.0,24.9,1.0,15.6
-2020,North America, All Countries,1.2,74.6,1.0,1.0,1.6,1.3,1.0,19.2
-2020,Latin America-Caribbean, All Countries,1.0,89.7,1.8,1.0,1.0,1.0,1.0,8.0
-2020,Europe, All Countries,1.0,72.2,1.0,1.0,1.0,6.8,1.0,20.0
-2020,Middle East-North Africa, All Countries,1.0,3.6,1.0,1.0,1.6,93.1,1.0,1.0
-2020,Sub-Saharan Africa, All Countries,1.0,62.0,3.2,1.0,1.0,31.4,1.0,3.0
-2020,Asia-Pacific, All Countries,11.3,7.2,8.6,26.0,1.0,25.7,1.2,20.0
+2020,World,All Countries,6.6,31.1,5.6,15.2,1.0,24.9,1.0,15.6
+2020,North America,All Countries,1.2,74.6,1.0,1.0,1.6,1.3,1.0,19.2
+2020,Latin America-Caribbean,All Countries,1.0,89.7,1.8,1.0,1.0,1.0,1.0,8.0
+2020,Europe,All Countries,1.0,72.2,1.0,1.0,1.0,6.8,1.0,20.0
+2020,Middle East-North Africa,All Countries,1.0,3.6,1.0,1.0,1.6,93.1,1.0,1.0
+2020,Sub-Saharan Africa,All Countries,1.0,62.0,3.2,1.0,1.0,31.4,1.0,3.0
+2020,Asia-Pacific,All Countries,11.3,7.2,8.6,26.0,1.0,25.7,1.2,20.0
 2020,Asia-Pacific,Afghanistan,1.0,1.0,1.0,1.0,1.0,99.0,1.0,1.0
 2020,Europe,Albania,1.0,16.7,1.0,1.0,1.0,82.1,1.0,1.0
 2020,Middle East-North Africa,Algeria,1.0,1.0,1.0,1.0,1.0,97.9,1.0,1.8
@@ -481,13 +481,13 @@ Year,Region,Country,Buddhists,Christians,Folk Religions,Hindus,Jews,Muslims,Othe
 2020,Latin America-Caribbean,Curacao,1.0,93.9,1.2,1.0,1.0,1.0,1.0,3.3
 2020,Latin America-Caribbean,Sint Maarten,1.0,93.9,1.2,1.0,1.0,1.0,1.0,3.3
 2020,Latin America-Caribbean,Caribbean Netherlands,1.0,93.9,1.2,1.0,1.0,1.0,1.0,3.3
-2030, World, All Countries,6.1,31.0,5.4,15.2,1.0,26.5,1.0,14.8
-2030,North America, All Countries,1.3,71.4,1.0,1.0,1.5,1.7,1.1,21.6
-2030,Latin America-Caribbean, All Countries,1.0,89.3,1.8,1.0,1.0,1.0,1.0,8.3
-2030,Europe, All Countries,1.0,69.9,1.0,1.0,1.0,7.8,1.0,21.2
-2030,Middle East-North Africa, All Countries,1.0,3.4,1.0,1.0,1.5,93.3,1.0,1.0
-2030,Sub-Saharan Africa, All Countries,1.0,60.8,3.2,1.0,1.0,32.8,1.0,2.9
-2030,Asia-Pacific, All Countries,10.7,7.4,8.2,26.7,1.0,27.0,1.1,19.0
+2030,World,All Countries,6.1,31.0,5.4,15.2,1.0,26.5,1.0,14.8
+2030,North America,All Countries,1.3,71.4,1.0,1.0,1.5,1.7,1.1,21.6
+2030,Latin America-Caribbean,All Countries,1.0,89.3,1.8,1.0,1.0,1.0,1.0,8.3
+2030,Europe,All Countries,1.0,69.9,1.0,1.0,1.0,7.8,1.0,21.2
+2030,Middle East-North Africa,All Countries,1.0,3.4,1.0,1.0,1.5,93.3,1.0,1.0
+2030,Sub-Saharan Africa,All Countries,1.0,60.8,3.2,1.0,1.0,32.8,1.0,2.9
+2030,Asia-Pacific,All Countries,10.7,7.4,8.2,26.7,1.0,27.0,1.1,19.0
 2030,Asia-Pacific,Afghanistan,1.0,1.0,1.0,1.0,1.0,99.0,1.0,1.0
 2030,Europe,Albania,1.0,15.4,1.0,1.0,1.0,83.6,1.0,1.0
 2030,Middle East-North Africa,Algeria,1.0,1.0,1.0,1.0,1.0,97.9,1.0,1.8
@@ -722,13 +722,13 @@ Year,Region,Country,Buddhists,Christians,Folk Religions,Hindus,Jews,Muslims,Othe
 2030,Latin America-Caribbean,Curacao,1.0,93.9,1.2,1.0,1.0,1.0,1.0,3.3
 2030,Latin America-Caribbean,Sint Maarten,1.0,93.9,1.2,1.0,1.0,1.0,1.0,3.3
 2030,Latin America-Caribbean,Caribbean Netherlands,1.0,93.9,1.2,1.0,1.0,1.0,1.0,3.3
-2040, World, All Countries,5.7,31.1,5.1,15.1,1.0,28.1,1.0,14.0
-2040,North America, All Countries,1.4,68.4,1.0,1.2,1.4,2.0,1.3,23.8
-2040,Latin America-Caribbean, All Countries,1.0,89.1,1.9,1.0,1.0,1.0,1.0,8.5
-2040,Europe, All Countries,1.0,67.5,1.0,1.0,1.0,9.0,1.0,22.3
-2040,Middle East-North Africa, All Countries,1.0,3.2,1.0,1.0,1.4,93.5,1.0,1.0
-2040,Sub-Saharan Africa, All Countries,1.0,59.6,3.2,1.0,1.0,34.1,1.0,2.7
-2040,Asia-Pacific, All Countries,10.1,7.5,7.8,27.2,1.0,28.3,1.1,17.9
+2040,World,All Countries,5.7,31.1,5.1,15.1,1.0,28.1,1.0,14.0
+2040,North America,All Countries,1.4,68.4,1.0,1.2,1.4,2.0,1.3,23.8
+2040,Latin America-Caribbean,All Countries,1.0,89.1,1.9,1.0,1.0,1.0,1.0,8.5
+2040,Europe,All Countries,1.0,67.5,1.0,1.0,1.0,9.0,1.0,22.3
+2040,Middle East-North Africa,All Countries,1.0,3.2,1.0,1.0,1.4,93.5,1.0,1.0
+2040,Sub-Saharan Africa,All Countries,1.0,59.6,3.2,1.0,1.0,34.1,1.0,2.7
+2040,Asia-Pacific,All Countries,10.1,7.5,7.8,27.2,1.0,28.3,1.1,17.9
 2040,Asia-Pacific,Afghanistan,1.0,1.0,1.0,1.0,1.0,99.0,1.0,1.0
 2040,Europe,Albania,1.0,14.4,1.0,1.0,1.0,84.8,1.0,1.0
 2040,Middle East-North Africa,Algeria,1.0,1.0,1.0,1.0,1.0,97.9,1.0,1.8
@@ -963,13 +963,13 @@ Year,Region,Country,Buddhists,Christians,Folk Religions,Hindus,Jews,Muslims,Othe
 2040,Latin America-Caribbean,Curacao,1.0,93.9,1.2,1.0,1.0,1.0,1.0,3.3
 2040,Latin America-Caribbean,Sint Maarten,1.0,93.9,1.2,1.0,1.0,1.0,1.0,3.3
 2040,Latin America-Caribbean,Caribbean Netherlands,1.0,93.9,1.2,1.0,1.0,1.0,1.0,3.3
-2050, World, All Countries,5.2,31.4,4.8,14.9,1.0,29.7,1.0,13.2
-2050,North America, All Countries,1.4,65.8,1.0,1.3,1.4,2.4,1.5,25.6
-2050,Latin America-Caribbean, All Countries,1.0,88.9,1.9,1.0,1.0,1.0,1.0,8.7
-2050,Europe, All Countries,1.0,65.2,1.0,1.0,1.0,10.2,1.0,23.3
-2050,Middle East-North Africa, All Countries,1.0,3.1,1.0,1.0,1.4,93.7,1.0,1.0
-2050,Sub-Saharan Africa, All Countries,1.0,58.5,3.2,1.0,1.0,35.2,1.0,2.7
-2050,Asia-Pacific, All Countries,9.6,7.7,7.4,27.7,1.0,29.5,1.0,17.0
+2050,World,All Countries,5.2,31.4,4.8,14.9,1.0,29.7,1.0,13.2
+2050,North America,All Countries,1.4,65.8,1.0,1.3,1.4,2.4,1.5,25.6
+2050,Latin America-Caribbean,All Countries,1.0,88.9,1.9,1.0,1.0,1.0,1.0,8.7
+2050,Europe,All Countries,1.0,65.2,1.0,1.0,1.0,10.2,1.0,23.3
+2050,Middle East-North Africa,All Countries,1.0,3.1,1.0,1.0,1.4,93.7,1.0,1.0
+2050,Sub-Saharan Africa,All Countries,1.0,58.5,3.2,1.0,1.0,35.2,1.0,2.7
+2050,Asia-Pacific,All Countries,9.6,7.7,7.4,27.7,1.0,29.5,1.0,17.0
 2050,Asia-Pacific,Afghanistan,1.0,1.0,1.0,1.0,1.0,99.0,1.0,1.0
 2050,Europe,Albania,1.0,13.4,1.0,1.0,1.0,85.9,1.0,1.0
 2050,Middle East-North Africa,Algeria,1.0,1.0,1.0,1.0,1.0,98.0,1.0,1.8

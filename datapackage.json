@@ -1,12 +1,12 @@
 {
   "name": "world-religion-projections",
   "title": "World religions projected to 2050",
-  "description": "Pew projects that by 2050 there will be nearly as many Muslims as Christians, about 2.8 billion against 2.9 billion, as the number of Muslims grows by 70% from 2010 and Christians by a third. The data gives Pew Research Center projections of the religious make-up of every country and territory, every ten years from 2010 to 2050.",
+  "description": "Pew now expects Muslims to outnumber Christians by 2035, in projections published in November 2026. This is its earlier set, from 2015, which had the two almost level by 2050, with 2.8 billion Muslims and 2.9 billion Christians. It gives the religious make-up of every country and territory, every ten years from 2010 to 2050.",
   "licenses": [
     {
-      "name": "CC-BY-4.0",
-      "path": "https://creativecommons.org/licenses/by/4.0/",
-      "title": "Creative Commons Attribution 4.0 International"
+      "name": "other-closed",
+      "path": "https://www.pewresearch.org/about/terms-and-conditions/",
+      "title": "Pew Research Center terms of use"
     }
   ],
   "sources": [
@@ -22,7 +22,7 @@
       "pathType": "local",
       "name": "by_rounded_percentage_share",
       "title": "By rounded percentage share",
-      "description": "Percentage share of each religious group by country and region for 2010 to 2050 in 10-year increments. Values shown as '<1%' in the original Pew source have been set to 1.0.",
+      "description": "Percentage share of each religious group by country and region for 2010 to 2050 in 10-year increments. Values shown as '<1%' in the original Pew source have been set to 1.0. Values shown as '>99%' have been set to 99.0.",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "ISO-8859-1",
@@ -273,7 +273,7 @@
   "views": [
     {
       "name": "muslims-catch-up",
-      "title": "Pew projects nearly as many Muslims as Christians by 2050",
+      "title": "In 2015 Pew expected nearly as many Muslims as Christians by 2050",
       "resources": [
         "world-major-3-religions"
       ],
@@ -413,7 +413,8 @@
             }
           }
         ]
-      }
+      },
+      "description": "Pew's 2015 projections, in billions of people. Its newer projections, from November 2026, have Muslims ahead by 2035."
     }
   ]
 }
